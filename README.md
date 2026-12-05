@@ -33,6 +33,8 @@
   </p>
 </div>
 
+English | [简体中文](./README.zh-CN.md)
+
 Carbon is IBM's open-source design system for products and experiences. This
 monorepo includes the React and web components libraries, Sass styles, design
 tokens, icons, pictograms, and tooling used to build with Carbon.
